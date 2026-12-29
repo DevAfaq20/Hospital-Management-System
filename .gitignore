@@ -1,0 +1,17 @@
+# Local hospital records may contain patient-identifying information.
+/data/
+
+# Local Java and editor build state.
+/out/
+/.metals/
+/.vscode/
+/hospital.jar
+/Start_Hospital_System.bat
+
+# Local crash dumps and replay logs.
+/hs_err_pid*.log
+/replay_pid*.log
+
+# Personal project documents and screenshots.
+/docs/
+/Screenshort_project/
